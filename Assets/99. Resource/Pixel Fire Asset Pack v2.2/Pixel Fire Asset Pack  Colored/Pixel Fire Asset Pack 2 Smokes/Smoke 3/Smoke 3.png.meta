@@ -547,7 +547,24 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Smoke 3_0: -5109568582020152369
+      Smoke 3_1: 7564960128792657275
+      Smoke 3_10: 7469570546627551264
+      Smoke 3_11: 7978551018793795223
+      Smoke 3_12: 5541333698497951998
+      Smoke 3_13: 8143943558429991852
+      Smoke 3_14: 7348466662514370837
+      Smoke 3_15: -7856558691233047118
+      Smoke 3_16: -6133585530531942767
+      Smoke 3_2: 7310793390479997013
+      Smoke 3_3: 7779085195327585976
+      Smoke 3_4: 5415779685756137206
+      Smoke 3_5: -7990290575218459886
+      Smoke 3_6: 4216140683167672160
+      Smoke 3_7: 535105511657052127
+      Smoke 3_8: -1791911320732640919
+      Smoke 3_9: -5260782202055681567
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

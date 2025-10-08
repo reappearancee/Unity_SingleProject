@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Smoke 2_10_0: 3777357983737012156
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
